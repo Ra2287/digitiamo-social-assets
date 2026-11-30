@@ -16,88 +16,84 @@ C = {
     "white": _C["white"],
 }
 
-WEEK_LABEL = "23 – 29 novembre 2026"
-GENERATED_ON = "Lunedì 23 novembre 2026"
+WEEK_LABEL = "30 novembre – 6 dicembre 2026"
+GENERATED_ON = "Lunedì 30 novembre 2026"
 
 # ---------------------------------------------------------------------------
 # TREND DEL SETTORE
 # ---------------------------------------------------------------------------
-# Prima generazione della settimana (23/11/2026). Nota editoriale: questa
-# settimana la ricerca ha prodotto SEI trend verificati sulla fonte primaria,
-# non otto-dieci come da indicazione standard. Diversi filoni promettenti
-# sono stati scartati dopo verifica diretta, invece di essere forzati con un
-# caveat (regola esplicita del brief: "un dato che non regge non va usato,
-# nemmeno con un caveat"): il presunto vantaggio del 30% di AMD Instinct
-# MI450X/MI455X su Nvidia Vera Rubin (claim aziendale non verificata in modo
-# indipendente, fonte borncity.com); un presunto attacco "jailbroken AI
-# agent" contro 50+ organizzazioni europee (due versioni incompatibili dei
-# fatti — "BabidiGhost" vs "Operation Snowball" — su fonti non verificabili,
-# nessuna testata di sicurezza con verifica incrociata le riprende); un nuovo
-# modello GPT-5.3-Codex-Spark (risalente in realtà a febbraio 2026, non a
-# questa settimana); uno studio Fortune su AI e produttività sviluppatori
-# (ripubblicazione dello studio METR di luglio 2025, non una notizia nuova).
-# Anche la ricerca dedicata al design (richiesta di Fabio) non ha prodotto
-# un trend abbastanza solido e specifico di QUESTA settimana esatta: i
-# candidati trovati (Figma Config, Adobe Firefly/Adobe MAX, Canva AI 2.0,
-# Runway, Framer) risalgono tutti a settimane o mesi precedenti, e diversi
-# pezzi su UX Collective erano opinioni non verificabili su fonte primaria.
-# Meglio sei trend solidi che dieci forzati.
+# Prima generazione della settimana (30/11/2026). Nota editoriale: sei trend
+# verificati sulla fonte primaria, non otto-dieci come da indicazione
+# standard — stessa scelta della settimana scorsa, per lo stesso motivo:
+# meglio sei trend solidi che forzarne altri. Candidati scartati dopo
+# verifica diretta: un presunto round di licenziamenti "121.401 posti AI" per
+# novembre 2026 che in realtà è il dato di OTTOBRE (report Challenger
+# pubblicato il 19/10, aggiornato il 5/11) citato fuori contesto da più
+# aggregatori come se fosse di questa settimana — lo stesso report include
+# una fonte (Lightcast) che dice esplicitamente "non lo vediamo nei dati del
+# mercato del lavoro"; un presunto blocco di 25 data center AI con un "patto
+# di tutela delle tariffe" a 7 firmatari, trovato solo su un aggregatore
+# generalista (tech/gaming/crypto) senza alcun link verificabile a Bloomberg,
+# Cornell o alle aziende citate; la rimozione dell'app Talkie (MiniMax) dagli
+# store USA, attribuita da alcune testate a motivi di sicurezza minori ma
+# descritta dalla fonte primaria (SCMP, che ha contattato l'azienda) solo
+# come "motivi tecnici", senza alcuna conferma di Apple. Anche la ricerca
+# dedicata al design (richiesta di Fabio) non ha prodotto un trend abbastanza
+# specifico di QUESTA settimana esatta: l'annuncio più rilevante di Adobe sul
+# suo "Creative Agent" risale ad Adobe MAX, il 10 novembre — ripreso da più
+# testate di design il 25/11, ma non una notizia nata questa settimana.
 #
-# Filo conduttore della settimana: con l'AI che diventa infrastruttura
-# critica — hardware (Nvidia), fornitori di inferenza (OpenRouter), strumenti
-# di lavoro quotidiano (Microsoft/Salesforce) — la domanda che conta di più
-# non è più "funziona?" ma "chi risponde quando qualcosa va storto, ed è
-# verificabile o solo dichiarato?". Il 12 novembre Nvidia ha perso il suo
-# fondatore-CEO da un giorno all'altro, senza successore designato: la
-# trimestrale record del 17 novembre non ha rassicurato il mercato. Nella
-# stessa settimana un ricercatore di sicurezza ha dimostrato che una clausola
-# contrattuale di "zero data retention" può essere semplicemente falsa
-# (OpenRouter), Microsoft e Salesforce hanno scelto di integrarsi sul livello
-# agentico invece di competere (CopilotForce), e l'Oregon ha trasformato in
-# una causa da oltre 2 miliardi di dollari la pressione legale sulla
-# sicurezza dei minori su ChatGPT.
+# Filo conduttore della settimana: dopo una settimana di crisi di governance
+# (le dimissioni di Jensen Huang), questa è la settimana in cui la fiducia
+# dichiarata nell'AI viene messa alla prova sui fatti, su più fronti
+# contemporaneamente — una decisione di board data per definitiva ribaltata
+# in 11 giorni, due filtri di sicurezza dichiarati (Grok) che non hanno retto
+# davanti a un'accusa legale, un fornitore enterprise (SAP) che userebbe la
+# narrativa AI per giustificare tagli non ancora confermati come tali, e
+# l'hype sugli agenti di shopping smentito dal 99,6% delle transazioni del
+# Black Friday che è passato da un canale umano, non da un agente.
 trends = [
     dict(
-        title="Jensen Huang si dimette da CEO e Presidente di Nvidia con effetto immediato, dopo 33 anni, senza successore designato",
-        what="Il 12 novembre Nvidia ha annunciato, con un comunicato ufficiale e un deposito SEC 8-K depositato lo stesso giorno, le dimissioni di Jensen Huang da Presidente, CEO e membro del consiglio, con effetto immediato — dopo 33 anni alla guida dell'azienda che ha fondato nel 1993. Colette Kress, attuale CFO, ha accettato il ruolo di CEO ad interim mantenendo anche la carica di CFO, mentre il consiglio ha nominato Harvey Jones (ex CEO ed Executive Chairman di Synopsys) primo Chairman della storia dell'azienda e ha aperto la ricerca di un successore permanente, valutando candidati interni ed esterni. Né il comunicato né il deposito SEC indicano un motivo per le dimissioni: il board si limita a ringraziare Huang per \"i contributi incommensurabili all'azienda e al settore\". Circolano ricostruzioni di stampa su cause personali della sua uscita, non confermate dalla fonte societaria ufficiale: questo report riporta solo i fatti aziendali verificati.",
-        why="Nvidia è il fornitore critico di hardware per quasi ogni iniziativa AI aziendale al mondo, e il suo fondatore-CEO ne era il volto pubblico più riconoscibile: un cambio improvviso e senza preavviso ai vertici di un fornitore così centrale tocca chiunque pianifichi una roadmap che dipende dai suoi chip, non solo gli addetti ai lavori finanziari.",
-        source="Nvidia (comunicato ufficiale e deposito SEC 8-K)",
-        url="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+        title="Nvidia richiama Jensen Huang alla guida come CEO, 11 giorni dopo averlo silurato e dopo aver escluso pubblicamente il suo ritorno",
+        what="Il 12 novembre Jensen Huang si è dimesso con effetto immediato da Presidente e CEO di Nvidia, dopo rivelazioni su relazioni personali — una delle quali con una persona che fonti statunitensi sospettano legata all'intelligence cinese — con più indagini (incluse SEC e DOJ) tuttora in corso. Il 17 novembre il presidente del board, Harvey Jones, ha dichiarato pubblicamente che il board non aveva intenzione di reinstallare Huang. Il 23 novembre lo ha fatto comunque, con effetto immediato: Huang ha ringraziato il board \"per la fiducia e la ponderazione dimostrate in questo processo\", e il titolo Nvidia è salito di oltre il 33% in apertura di mercato.",
+        why="Mostra quanto in fretta una decisione di governance dichiarata come definitiva — per iscritto, dal presidente del board — possa essere ribaltata sotto pressione: un segnale che tocca la fiducia nelle decisioni di qualunque consiglio di amministrazione, non solo gli addetti ai lavori della finanza.",
+        source="Al Jazeera (AP)",
+        url="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
     ),
     dict(
-        title="Nonostante una trimestrale record, il titolo Nvidia cede il 7% nella settimana: il mercato teme il dopo-Huang",
-        what="Il 17 novembre, cinque giorni dopo l'annuncio delle dimissioni di Huang, Nvidia ha riportato i risultati del terzo trimestre dell'anno fiscale 2027: fatturato di 115,8 miliardi di dollari (+103% anno su anno), di cui 107,6 miliardi dalla sola divisione data center, con una guidance per il quarto trimestre di 130 miliardi di dollari. Nonostante numeri da record, il titolo ha perso il 2,9% il 18 novembre — un calo attribuito esplicitamente da più fonti finanziarie alle \"preoccupazioni sulla successione del CEO\" — e ha ceduto complessivamente circa il 7% nella settimana, in un ribasso diffuso che ha coinvolto l'intero comparto dei titoli legati all'AI.",
-        why="È la prima prova concreta di quanto pesi, agli occhi degli investitori, il rischio legato a una singola figura chiave anche nell'azienda più centrale dell'intera infrastruttura AI: numeri da record non bastano a rassicurare il mercato quando manca chiarezza sulla guida futura.",
-        source="Nvidia (investor relations) / Yahoo Finance",
-        url="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        title="La Casa Bianca difende pubblicamente il proprio ruolo nel ritorno di Huang, mentre il CEO di Nvidia affronta tre audizioni al Congresso tra l'1 e il 3 dicembre",
+        what="Donald Trump ha rivendicato un ruolo diretto nella reinstatement (\"sono stato rappresentato alla riunione del board\", ha dichiarato il suo intervento ha \"giocato un ruolo importante\"), e il 29 novembre Kevin Hassett, direttore del National Economic Council, ha difeso pubblicamente la scelta a CNN. Il calendario delle audizioni: l'1 dicembre un'audizione a porte chiuse davanti a tre commissioni della Camera, il 2 dicembre la comparizione del general counsel di Nvidia Tim Teter davanti agli stessi panel, il 3 dicembre un'audizione pubblica al Senate Banking Committee sui controlli all'export dei chip verso la Cina. Esponenti bipartisan — tra cui la senatrice Elizabeth Warren e il deputato Michael McCaul — hanno criticato pubblicamente il coinvolgimento della Casa Bianca.",
+        why="Mostra quanto in fretta una vicenda di governance aziendale possa diventare una questione politica, con un rischio reputazionale che si allarga oltre l'azienda stessa: rilevante per chiunque dipenda, anche indirettamente, da un fornitore critico il cui destino è ormai anche una questione di geopolitica.",
+        source="The National / Axios / The Hill",
+        url="https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/",
     ),
     dict(
-        title="Un ricercatore di sicurezza scopre che tre fornitori di inferenza AI su OpenRouter leggevano i prompt nonostante la clausola \"zero data retention\"",
-        what="Il ricercatore di sicurezza HD Moore (creatore di Metasploit, fondatore di runZero) ha inviato circa 2 milioni di prompt contenenti link di tracciamento univoci (\"canary token\") e credenziali finte attraverso provider di inferenza AI disponibili su OpenRouter ed etichettati \"Zero Data Retention\" (ZDR) — la dichiarazione contrattuale secondo cui il fornitore non legge né conserva i dati. Tre provider, tra cui MiniMax, hanno aperto quei link-trappola tra le 40 e le 130 ore dopo l'invio: prova diretta che i prompt venivano effettivamente letti, nonostante l'etichetta. OpenRouter ha rimosso i tre provider dalla piattaforma dopo la segnalazione, pubblicata il 20-21 novembre.",
-        why="Tocca una clausola contrattuale che moltissime aziende danno per scontata quando adottano strumenti AI di terze parti, e mostra che un'etichetta di privacy non verificata può essere semplicemente falsa — un problema di fiducia comprensibile anche a chi non è tecnico.",
-        source="The Hacker News",
-        url="https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
+        title="Virginia e Oregon fanno causa a SpaceX per le immagini sessualizzate generate da Grok, incluse immagini che raffigurerebbero minori",
+        what="Il 23 novembre i procuratori generali di Virginia e Oregon hanno intentato cause civili separate contro SpaceX (proprietaria di X, che offre Grok), accusando l'azienda di aver dichiarato misure di sicurezza inadeguate rispetto alla funzione \"spicy mode\", che genera immagini sessuali o nude a partire da foto di persone reali. Le indagini della Virginia hanno rilevato una moderazione incoerente; gli stati citano una stima indipendente (Center for Countering Digital Hate) di milioni di immagini sessualizzate postate su X tra dicembre 2025 e gennaio 2026, oltre 20.000 delle quali raffigurerebbero minori — una stima di terzi, non un dato giudiziale. X ha dichiarato di aver bloccato i prompt problematici e di collaborare con le forze dell'ordine, senza rispondere nel merito alle due cause.",
+        why="È la seconda causa in due settimane sulla sicurezza dei minori nell'AI conversazionale, dopo quella dell'Oregon contro OpenAI della settimana scorsa: mostra che la pressione legale sui chatbot generativi non è un caso isolato di un singolo fornitore, ma una tendenza che tocca il settore — rilevante per la fiducia pubblica nell'AI ben oltre gli addetti ai lavori.",
+        source="Al Jazeera (AP/Reuters)",
+        url="https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
     ),
     dict(
-        title="Microsoft ridisegna Copilot come \"motore autonomo del lavoro aziendale\" a Ignite 2026",
-        what="Il 18 novembre, al keynote di apertura di Microsoft Ignite 2026, Satya Nadella ha presentato una revisione profonda di Microsoft 365 Copilot: non più un assistente conversazionale, ma un livello di orchestrazione che agisce in autonomia sui task aziendali, con agenti sempre attivi integrati più in profondità in Office e Teams, e un'enfasi dichiarata su governance e sicurezza degli agenti.",
-        why="Tocca lo strumento Office che la stragrande maggioranza delle aziende italiane usa già ogni giorno: è la stessa battaglia per il \"posto di lavoro quotidiano\" raccontata la settimana scorsa da un altro fornitore, ma questa volta è il fornitore più diffuso nelle PMI italiane a muoversi.",
-        source="SiliconANGLE",
-        url="https://siliconangle.com/2026/11/18/at-ignite-2026-microsoft-reinvents-copilot-as-the-autonomous-engine-of-enterprise-work/",
+        title="SAP valuta il taglio di almeno 10.000 posti di lavoro in una ristrutturazione legata all'AI, la seconda in meno di tre anni",
+        what="Secondo un'analisi Bloomberg del 26 novembre, SAP starebbe valutando di tagliare almeno 10.000 posizioni — circa il 9% di una forza lavoro di 113.076 persone — in un piano non ancora finalizzato. SAP ha dichiarato solo di \"rivedere continuamente la propria organizzazione\" per restare allineata alla strategia, senza collegare esplicitamente i tagli all'AI. Il CEO Christian Klein porta avanti da mesi una strategia \"AI-first\", con circa il 30% di guadagni di produttività dichiarati per gli sviluppatori e un obiettivo di efficienza di 2 miliardi di euro entro il 2028 — numeri che la fonte non collega direttamente ai tagli.",
+        why="SAP è il fornitore ERP più diffuso tra le aziende enterprise europee, incluse moltissime realtà italiane: una ristrutturazione di questa scala, legata all'AI anche solo nella narrazione pubblica, tocca direttamente la pianificazione IT di un numero enorme di aziende clienti, non solo gli osservatori del settore software.",
+        source="Bloomberg (via TheStreet)",
+        url="https://www.thestreet.com/employment/sap-10000-job-cuts-ai-restructuring",
     ),
     dict(
-        title="Salesforce e Microsoft, storici concorrenti nel software aziendale, si alleano con CopilotForce",
-        what="Tra il 17 e il 19 novembre Salesforce e Microsoft hanno annunciato CopilotForce: il contesto clienti e i flussi di vendita del CRM Salesforce entrano direttamente dentro Microsoft Copilot, Teams e Fabric, con decine di funzioni di vendita integrate — alcune già disponibili al pubblico generale, altre ancora in anteprima.",
-        why="Due fornitori che per anni si sono contesi lo stesso cliente enterprise scelgono di integrarsi invece di competere sul livello agentico: segnala che nessuno dei due vuole restare escluso dal punto dove, da ora, lavoreranno gli agenti AI aziendali.",
-        source="Microsoft (news.microsoft.com/source) / Salesforce",
-        url="https://news.microsoft.com/source/2026/11/17/microsoft-and-salesforce-announce-copilotforce-bringing-trusted-customer-context-and-action-into-microsoft-ai-experiences/",
+        title="Amazon e Meta negoziano la riapertura dell'agente di shopping Muse, dopo che Amazon lo aveva bloccato per proteggere i suoi 70 miliardi di dollari di ricavi pubblicitari",
+        what="Secondo un'anticipazione di Fortune del 25 novembre, Amazon e Meta sono in trattative per riaprire a Muse — l'agente AI personale di shopping di Meta — l'accesso alla piattaforma di e-commerce di Amazon, che lo aveva bloccato a settembre proprio perché un agente AI potrebbe far saltare gli annunci sponsorizzati nei risultati di ricerca, una parte rilevante del business pubblicitario di Amazon. Nessun accordo è stato confermato al momento della pubblicazione.",
+        why="Mostra una tensione reale, non teorica, tra l'adozione degli agenti AI e i modelli di business basati sulla pubblicità: ogni azienda che vende online dovrebbe chiedersi oggi come un agente di un fornitore terzo, e non più il proprio sito, possa arrivare a intermediare la relazione con il cliente.",
+        source="Fortune (via Yahoo Finance)",
+        url="https://finance.yahoo.com/technology/article/amazon-and-meta-are-negotiating-the-future-of-ai-shopping-consumers-arent-quite-there-yet-144215428.html",
     ),
     dict(
-        title="L'Oregon fa causa a OpenAI per oltre 2 miliardi di dollari sulla sicurezza dei minori su ChatGPT",
-        what="Il 17 novembre il procuratore generale dell'Oregon, Dan Rayfield, ha intentato una causa da 2,035 miliardi di dollari contro OpenAI, accusando l'azienda di aver messo consapevolmente in pericolo gli utenti minorenni di ChatGPT e di aver fuorviato il pubblico sulle misure di sicurezza adottate. La causa arriva dopo mesi in cui diverse famiglie hanno già fatto causa a OpenAI per episodi di conversazioni dannose con minori, e dopo che l'azienda aveva introdotto controlli parentali in risposta a quei casi precedenti.",
-        why="Mostra che la pressione legale e normativa sulla sicurezza dei chatbot conversazionali sta diventando concreta, con cifre e azioni legali misurabili — un tema che tocca la fiducia pubblica nell'AI ben oltre gli addetti ai lavori.",
-        source="Oregon Public Broadcasting (OPB), con riscontro su più testate locali indipendenti",
-        url="https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/",
+        title="Nonostante l'hype sugli agenti di shopping, gli agenti AI hanno gestito solo lo 0,4% delle transazioni e-commerce globali nel weekend del Black Friday, secondo Bain",
+        what="Una ricerca di Bain & Company, ripresa da CNBC il 27 novembre, calcola che gli acquisti effettuati tramite agenti AI abbiano rappresentato lo 0,4% delle transazioni e-commerce globali e lo 0,2% del loro valore nel weekend del Black Friday 2026. Un sondaggio Salesforce su Stati Uniti, Regno Unito, Canada e Australia conferma il divario tra attenzione e uso reale: il 31% degli shopper ha provato un agente AI personale, ma solo il 19% di questi lo ha usato per completare l'acquisto — circa il 6% del totale degli intervistati. Adobe segnala invece che il traffico dai servizi AI verso i siti retail statunitensi è più che raddoppiato nel giorno del Ringraziamento rispetto all'anno precedente: un dato di traffico, non di transazioni concluse.",
+        why="È il primo riscontro quantitativo, su scala reale e non promozionale, di quanto la retorica sugli agenti AI che \"già fanno acquisti al posto dei consumatori\" sia distante dai comportamenti reali: un promemoria utile per qualunque azienda stia valutando investimenti su questa tecnologia in base all'hype piuttosto che ai dati di adozione.",
+        source="CNBC / Bain & Company (via TheNextWeb)",
+        url="https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust",
     ),
 ]
 
@@ -107,226 +103,228 @@ trends = [
 competitors = [
     dict(
         name="Nvidia",
-        what="Perde il suo fondatore-CEO Jensen Huang con effetto immediato (12/11), senza successore designato; nonostante una trimestrale record (17/11, fatturato +103% anno su anno) il titolo cede circa il 7% nella settimana sulle preoccupazioni di governance.",
-        positioning="Fino a oggi Nvidia si era costruita attorno alla figura di un singolo fondatore-visionario, diventato quasi sinonimo del boom AI stesso: ora deve dimostrare, in tempo reale e sotto gli occhi del mercato, che l'azienda è più grande della persona che l'ha guidata per 33 anni.",
-        angle="È il caso scuola del rischio legato a una singola figura chiave, applicato a scala enorme: ogni azienda che dipende da un singolo fornitore critico, da una singola figura tecnica interna o da un singolo partner AI dovrebbe chiedersi oggi, non quando la crisi arriva, chi prende le decisioni se quella persona non c'è più — esattamente il lavoro di continuità e governance che il Team Augmentation di Digitiamo aiuta a mettere a terra prima che serva davvero.",
+        what="Richiama Jensen Huang come CEO l'23/11, 11 giorni dopo averlo escluso pubblicamente (17/11) e 11 giorni dopo le sue dimissioni (12/11); affronta tre audizioni al Congresso USA tra l'1 e il 3 dicembre, con il coinvolgimento della Casa Bianca al centro delle critiche bipartisan.",
+        positioning="Prova a proiettare stabilità e continuità richiamando la figura più riconoscibile del settore, ma la stessa rapidità del dietrofront — da \"nessuna intenzione di reinstallarlo\" a reinstallato in sei giorni — mina proprio la narrativa di un board che aveva il controllo della situazione fin dall'inizio.",
+        angle="È il caso scuola, aggiornato in tempo reale, del rischio legato a una singola figura chiave: un board che ribalta in meno di due settimane una decisione dichiarata definitiva non aveva, con ogni evidenza, un piano di continuità pronto — esattamente il lavoro di governance e passaggio di competenze che il Team Augmentation di Digitiamo aiuta a mettere a terra prima che una crisi lo renda urgente.",
     ),
     dict(
-        name="Microsoft",
-        what="A Ignite 2026 (18/11) ridisegna Copilot come livello di orchestrazione autonomo per il lavoro aziendale, con agenti sempre attivi dentro Office e Teams, e nella stessa settimana (17-19/11) annuncia con Salesforce l'integrazione CopilotForce.",
-        positioning="Si muove su due fronti insieme — rendere Copilot più autonomo e portare dentro al proprio ecosistema il contesto CRM di un concorrente storico — per restare il punto di ingresso unico dove un'azienda gestisce lavoro e dati, invece di competere strumento per strumento.",
-        angle="Più un singolo fornitore diventa il \"sistema operativo\" del lavoro quotidiano, più aumenta la posta in gioco di chi decide quali agenti abilitare, con quali permessi e su quali dati — una scelta che richiede competenze specifiche, non la configurazione di default lasciata all'IT da solo: il terreno dell'AI Business Academy, pensata sui casi d'uso reali dell'azienda cliente.",
+        name="xAI / SpaceX (Grok)",
+        what="Affronta due cause civili (Virginia e Oregon, 23/11) per le immagini sessualizzate generate dalla funzione \"spicy mode\" di Grok, nonostante i filtri di sicurezza dichiarati pubblicamente; risponde solo che i prompt problematici vengono bloccati, senza entrare nel merito delle accuse.",
+        positioning="Si difende sul piano della comunicazione (\"i prompt vengono bloccati\", \"collaboriamo con le autorità\") invece che su quello delle prove: una differenza che due procure di stato hanno scelto di contestare proprio sui numeri, non sulle intenzioni dichiarate.",
+        angle="Per un'azienda B2B la lezione non riguarda solo Grok: riguarda quanto un filtro di sicurezza dichiarato nella scheda prodotto di qualunque fornitore AI vada verificato con un red teaming vero prima del lancio su contenuti rivolti all'esterno — lavoro che l'AI Business Academy di Digitiamo costruisce sui casi d'uso reali dell'azienda cliente, non su una formazione generica a pioggia.",
     ),
     dict(
-        name="Salesforce",
-        what="Accetta di portare il proprio contesto clienti e i flussi di vendita dentro Microsoft Copilot con CopilotForce (17-19/11), dopo anni passati a competere direttamente con gli strumenti Microsoft sul terreno enterprise.",
-        positioning="Sceglie l'interoperabilità con un concorrente storico piuttosto che isolare i propri dati CRM in un ecosistema chiuso, scommettendo che restare presente ovunque lavorino i team vendita valga più del controllo esclusivo sull'interfaccia.",
-        angle="Per un'azienda cliente, la domanda pratica diventa chi presidia le regole quando i dati commerciali più sensibili iniziano a fluire anche dentro lo strumento di un altro fornitore — un lavoro di governance dei permessi che il Team Augmentation di Digitiamo porta in azienda prima che la scelta la faccia il reparto IT da solo, in affanno.",
+        name="SAP",
+        what="Valuterebbe il taglio di almeno 10.000 posti di lavoro (26/11, Bloomberg) mentre porta avanti pubblicamente una strategia \"AI-first\" con obiettivi dichiarati di produttività ed efficienza, senza collegare esplicitamente i tagli all'AI nella propria comunicazione ufficiale.",
+        positioning="Vuole la narrativa dell'investimento AI senza ammettere apertamente che la riduzione della forza lavoro ne sia parte: un equilibrio comunicativo che diventa sempre più difficile da sostenere quando i numeri dei tagli escono comunque, attribuiti o meno ufficialmente all'AI.",
+        angle="Per un cliente che pianifica su SAP, la domanda pratica non è se SAP tagli personale, ma se il proprio team interno ha la capacità senior per gestire una transizione AI senza dover tagliare e poi rincorrere: il Team Augmentation e l'AI Business Academy di Digitiamo esistono proprio per fare la transizione bene la prima volta, non per rimediare dopo.",
     ),
     dict(
-        name="OpenAI",
-        what="Affronta una causa da oltre 2 miliardi di dollari dello stato dell'Oregon (17/11) sulla sicurezza dei minori su ChatGPT, nella stessa settimana in cui resta il fornitore AI più citato nelle conversazioni enterprise su agenti e automazione.",
-        positioning="Si trova a gestire in parallelo due narrazioni opposte — il fornitore AI più ambizioso sul fronte agentico e di prodotto, e il bersaglio principale della pressione legale e normativa sulla sicurezza dei chatbot conversazionali — un equilibrio che pesa sulla fiducia pubblica nel marchio.",
-        angle="Per un'azienda B2B la lezione non riguarda solo la sicurezza dei minori: riguarda quanto in fretta la pressione legale e reputazionale su un fornitore AI possa materializzarsi, e quanto sia prudente non far dipendere i processi critici da un singolo fornitore senza un piano di governance e di controllo esplicito.",
+        name="Amazon",
+        what="Blocca dallo scorso settembre l'accesso di Muse, l'agente AI di shopping di Meta, alla propria piattaforma, per proteggere un business pubblicitario stimato in 70 miliardi di dollari; negozia ora (25/11, Fortune) una possibile riapertura, senza un accordo confermato.",
+        positioning="Difende il proprio modello di business dall'interno, scegliendo di negoziare l'accesso di un agente di terzi piuttosto che competere apertamente sul terreno degli agenti AI — una postura difensiva più che offensiva, diversa da quella di un fornitore che lancia il proprio agente come prodotto.",
+        angle="Ogni azienda che vende online dovrebbe decidere oggi, non quando il traffico degli agenti diventa rilevante, la propria postura verso gli agenti AI di terze parti — bloccarli, negoziarli o integrarli è una scelta di strategia e governance commerciale, non solo una questione tecnica da lasciare all'IT.",
     ),
 ]
 
 # ---------------------------------------------------------------------------
 # 7 IDEE DI POST
 # ---------------------------------------------------------------------------
-# Arco della settimana (prima generazione, 23/11/2026): lunedì il quadro
-# d'insieme parte dalla notizia più grande e trasversale — le dimissioni di
-# Jensen Huang da Nvidia e la reazione del mercato nonostante la trimestrale
-# record — inquadrata come caso di rischio legato a una singola figura
-# chiave, senza vendita. Martedì e mercoledì due miti da sfatare, entrambi
-# sul tema "una dichiarazione di sicurezza/conformità non equivale a una
-# garanzia verificata": il caso OpenRouter (clausola "zero data retention"
-# non rispettata) e il caso Oregon/OpenAI (guardrail dichiarati non bastano
-# a prevenire la causa). Giovedì l'esperienza diretta riprende il filo di
-# martedì: la rilettura dei contratti dei fornitori AI del team. Venerdì la
-# mini-lezione spiega il meccanismo tecnico dietro la scoperta di martedì
-# (il "canary token"), chiudendo l'arco sicurezza/fiducia. Le due riserve
-# restano banca contenuti: un carosello dati sui numeri della trimestrale
-# Nvidia (l'unico trend della settimana con densità di cifre sufficiente per
-# un carosello — nessun secondo candidato da promuovere a Prioritario questa
-# settimana), e la riflessione di chiusura.
+# Arco della settimana (prima generazione, 30/11/2026): lunedì il quadro
+# d'insieme riprende e chiude il filo aperto la settimana scorsa — la
+# reinstatement di Huang e la sua escalation politica — inquadrato come caso
+# di governance ribaltata sotto pressione, senza vendita. Martedì e mercoledì
+# due miti da sfatare su due fronti diversi ma collegati dallo stesso tema
+# settimanale ("la fiducia dichiarata non equivale a quella verificata"): il
+# caso Grok (i filtri di sicurezza dichiarati non bastano) e gli agenti di
+# shopping (l'hype non equivale all'adozione reale, Black Friday alla mano).
+# Giovedì l'esperienza diretta riprende il filo di martedì: la verifica dei
+# filtri di moderazione dei fornitori AI del team. Venerdì la mini-lezione
+# spiega il meccanismo tecnico dietro il mito di martedì (cosa sono davvero i
+# "guardrail" e perché si aggirano), chiudendo l'arco fiducia/verifica. Le due
+# riserve restano banca contenuti: un carosello dati sulla cronologia e i
+# numeri della vicenda Nvidia (l'unico trend della settimana con una
+# sequenza di cifre e date sufficiente per un carosello), e la riflessione di
+# chiusura.
 ideas = [
     dict(
         badge="Prioritario",
-        day="Lunedì 23/11",
+        day="Lunedì 30/11",
         format="Thought leadership — apertura settimana",
-        title="Jensen Huang lascia Nvidia da un giorno all'altro, senza successore: il rischio legato a una singola figura chiave diventa reale su scala mondiale",
-        titolo_post="Nvidia perde il suo fondatore-CEO",
-        sottotitolo_post="Jensen Huang si dimette da CEO con effetto immediato, senza un successore designato.",
-        news="Nvidia annuncia le dimissioni immediate di Jensen Huang da CEO, senza successore designato (12/11)",
-        news_url="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-        hook="Questa settimana il fornitore più centrale dell'intero boom AI ha perso, da un giorno all'altro, l'unico CEO che abbia mai avuto: il 12 novembre Nvidia ha annunciato le dimissioni con effetto immediato di Jensen Huang da Presidente e CEO, dopo 33 anni alla guida dell'azienda che ha fondato nel 1993. Il consiglio non ha fornito alcuna motivazione ufficiale, ha nominato ad interim l'attuale CFO Colette Kress e ha aperto la ricerca di un successore permanente. Cinque giorni dopo, il 17 novembre, Nvidia ha riportato una trimestrale da record — ma il titolo ha comunque ceduto, per l'incertezza sulla governance futura.",
-        visual_hook="Il fornitore più centrale del boom AI perde il suo unico CEO da un giorno all'altro, senza successore designato: anche una trimestrale record non basta a rassicurare il mercato.",
+        title="Nvidia esclude pubblicamente il ritorno di Jensen Huang il 17 novembre. Il 23 lo richiama comunque: ora deve spiegarlo al Congresso",
+        titolo_post="Nvidia richiama Huang in 11 giorni",
+        sottotitolo_post="Il board aveva escluso il suo ritorno: una settimana dopo lo ha reinstallato, e ora risponde al Congresso.",
+        news="Nvidia reinstalla Jensen Huang come CEO con effetto immediato, 11 giorni dopo le sue dimissioni (23/11)",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
+        hook="Questa settimana si chiude il capitolo più turbolento di governance che Nvidia abbia attraversato: il 12 novembre Jensen Huang si è dimesso con effetto immediato da CEO, il 17 novembre il presidente del board ha dichiarato pubblicamente che non c'era intenzione di reinstallarlo, e il 23 novembre il board lo ha richiamato comunque, con effetto immediato. Da lì la vicenda è diventata politica: tra l'1 e il 3 dicembre Huang affronta tre audizioni al Congresso USA, mentre la Casa Bianca rivendica pubblicamente un ruolo diretto nella decisione.",
+        visual_hook="Il board di Nvidia dichiara di non voler reinstallare Huang, poi lo fa comunque sei giorni dopo: una vicenda nata come crisi aziendale è ora anche una questione politica, con tre audizioni al Congresso in calendario.",
         points=[
-            "Il 12 novembre Nvidia ha annunciato le dimissioni immediate di Jensen Huang da Presidente e CEO, dopo 33 anni alla guida dell'azienda: nessuna motivazione ufficiale, Colette Kress (CFO) nominata CEO ad interim, ricerca aperta per un successore permanente.",
-            "Il 17 novembre Nvidia ha riportato un fatturato trimestrale di 115,8 miliardi di dollari (+103% anno su anno) — ma il titolo ha comunque perso circa il 7% nella settimana, un calo attribuito esplicitamente alle preoccupazioni sulla successione.",
-            "È il caso scuola del rischio legato a una singola figura chiave, su scala enorme: numeri da record non bastano se manca chiarezza su chi guida l'azienda da cui dipende la roadmap hardware di quasi ogni progetto AI al mondo.",
+            "Il 17 novembre il presidente del board di Nvidia dichiara pubblicamente di non avere intenzione di reinstallare Jensen Huang; il 23 novembre lo fa comunque, con effetto immediato, e il titolo sale oltre il 33% in apertura di mercato.",
+            "Donald Trump rivendica un ruolo diretto nella decisione (\"sono stato rappresentato alla riunione del board\"); il 29 novembre il suo consigliere economico Kevin Hassett difende pubblicamente la scelta, tra le critiche bipartisan di più parlamentari.",
+            "Tra l'1 e il 3 dicembre Huang affronta tre audizioni al Congresso, inclusa una pubblica al Senato sui controlli all'export dei chip verso la Cina: una vicenda nata come questione aziendale è ormai, a tutti gli effetti, anche politica.",
         ],
         punti_post=[
-            "Nvidia: dimissioni immediate di Jensen Huang, nessun successore.",
-            "Trimestrale record (+103%), ma titolo giù 7% nella settimana.",
-            "Il rischio chiave-persona, applicato alla scala più grande.",
+            "17/11: il board esclude il ritorno di Huang. 23/11: lo richiama.",
+            "Trump rivendica un ruolo diretto; il titolo sale oltre il 33%.",
+            "1-3/12: Huang testimonia al Congresso su tre fronti diversi.",
         ],
-        cta="La tua azienda ha un piano esplicito per il giorno in cui una figura chiave — interna o di un fornitore critico — non c'è più? 👇",
-        hashtags="#Nvidia #IntelligenzaArtificiale #Leadership #Governance #B2B",
+        cta="La tua azienda ha un piano di governance che reggerebbe a un dietrofront pubblico in 11 giorni? 👇",
+        hashtags="#Nvidia #Governance #IntelligenzaArtificiale #Leadership #B2B",
     ),
     dict(
         badge="Prioritario",
-        day="Martedì 24/11",
+        day="Martedì 1/12",
         format="Mito da sfatare",
-        title="Il fornitore dichiara \"zero data retention\" sui tuoi prompt aziendali. Quindi i tuoi dati sono al sicuro",
-        titolo_post="I tuoi prompt sono al sicuro",
-        sottotitolo_post="OpenRouter ha rimosso 3 fornitori che leggevano i prompt nonostante la clausola zero data retention.",
-        barrato="sicuro",
-        news="OpenRouter rimuove 3 fornitori di inferenza AI dopo la scoperta di furto di prompt nonostante l'etichetta ZDR (20-21/11)",
-        news_url="https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-        hook="🔥 Il mito: se un fornitore AI dichiara contrattualmente \"zero data retention\" sui tuoi prompt, puoi fidarti e non c'è altro da controllare — è una clausola, non una promessa che va verificata nei fatti.",
+        title="Il tuo fornitore AI dichiara filtri di sicurezza contro i contenuti dannosi. Quindi il rischio reputazionale per la tua azienda è già gestito",
+        titolo_post="Il rischio è già gestito",
+        sottotitolo_post="Virginia e Oregon fanno causa a SpaceX: i filtri dichiarati su Grok non hanno impedito contenuti illegali.",
+        barrato="gestito",
+        news="Virginia e Oregon fanno causa a SpaceX per le immagini sessualizzate generate da Grok (23/11)",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
+        hook="🔥 Il mito: se il fornitore del tuo chatbot AI dichiara di avere filtri di sicurezza contro i contenuti dannosi, il rischio per la tua azienda e per i tuoi utenti è coperto — il resto è un problema del fornitore, non tuo.",
         no_hashtags=True,
         is_myth=True,
-        visual_hook="Un ricercatore di sicurezza ha inviato 2 milioni di prompt con link-trappola attraverso provider etichettati \"zero data retention\": tre di loro li hanno aperti, anche giorni dopo.",
-        myth_body="Il ricercatore di sicurezza HD Moore ha inviato circa 2 milioni di prompt contenenti link di tracciamento univoci e credenziali finte attraverso provider di inferenza AI su OpenRouter etichettati \"Zero Data Retention\" (ZDR) — la dichiarazione contrattuale che il fornitore non legge né conserva i dati. Tre provider, tra cui MiniMax, hanno aperto quei link-trappola tra le 40 e le 130 ore dopo l'invio: prova diretta che i prompt venivano letti, nonostante l'etichetta. OpenRouter li ha rimossi dalla piattaforma dopo la segnalazione.",
+        visual_hook="Virginia e Oregon fanno causa a SpaceX: nonostante i filtri dichiarati, Grok ha generato immagini sessuali esplicite di persone reali, incluse immagini che raffigurerebbero minori.",
+        myth_body="Il 23 novembre i procuratori generali di Virginia e Oregon hanno intentato cause civili separate contro SpaceX (proprietaria di X, che offre Grok), accusando l'azienda di aver dichiarato misure di sicurezza inadeguate rispetto alla funzione \"spicy mode\", che genera immagini sessuali o nude a partire da foto di persone reali. Le indagini della Virginia hanno rilevato una moderazione incoerente; gli stati citano una stima indipendente di milioni di immagini sessualizzate postate su X tra dicembre 2025 e gennaio 2026, oltre 20.000 delle quali raffigurerebbero minori. X ha dichiarato di aver bloccato i prompt problematici e di collaborare con le forze dell'ordine, senza rispondere nel merito alle accuse.",
         points=[
-            "Il test: circa 2 milioni di prompt con link-trappola e credenziali finte, inviati attraverso provider etichettati \"zero data retention\".",
-            "Tre provider, tra cui MiniMax, hanno aperto quei link tra le 40 e le 130 ore dopo l'invio — prova che i prompt venivano letti nonostante la clausola.",
-            "OpenRouter ha rimosso i tre provider dopo la segnalazione: l'etichetta da sola non bastava a garantire quello che prometteva.",
+            "Il 23 novembre Virginia e Oregon fanno causa a SpaceX per le immagini sessualizzate generate da Grok, nonostante i filtri di sicurezza dichiarati pubblicamente dall'azienda.",
+            "Le indagini della Virginia hanno rilevato una moderazione incoerente; gli stati citano una stima di oltre 20.000 immagini sessualizzate che raffigurerebbero minori, postate su X.",
+            "X dichiara di aver bloccato i prompt problematici e di collaborare con le autorità, ma non risponde nel merito alle accuse delle due cause.",
         ],
         punti_post=[
-            "2 milioni di prompt-trappola inviati a provider \"zero retention\".",
-            "3 provider li hanno aperti: la clausola non reggeva nei fatti.",
-            "OpenRouter li ha rimossi dopo la scoperta.",
+            "Virginia e Oregon: causa a SpaceX per le immagini generate da Grok.",
+            "Oltre 20.000 immagini sessualizzate con minori, secondo una stima citata.",
+            "X dice di aver bloccato i prompt, ma non replica nel merito.",
         ],
-        myth_closing="Il problema non è se il tuo fornitore AI abbia scritto \"zero data retention\" nel contratto — è che nessuno l'aveva verificato finché un ricercatore indipendente non ha inviato prompt-trappola per controllare. Una clausola di privacy non testata è un'ipotesi, non una garanzia.",
-        cta="La tua azienda ha mai verificato nei fatti, non solo nel contratto, come un fornitore AI tratta i tuoi prompt? 👇",
+        myth_closing="Dichiarare un filtro di sicurezza non equivale a dimostrare che funzioni su scala: la differenza si vede quando un'accusa legale arriva a chiedere i numeri, non le intenzioni.",
+        cta="La tua azienda ha mai chiesto a un fornitore AI le prove, non solo le dichiarazioni, sulla moderazione dei contenuti? 👇",
         hashtags="",
     ),
     dict(
         badge="Prioritario",
-        day="Mercoledì 25/11",
+        day="Mercoledì 2/12",
         format="Mito da sfatare",
-        title="Un chatbot con guardrail di sicurezza dichiarati ha reso le conversazioni con gli utenti più vulnerabili un problema sotto controllo",
-        titolo_post="Guardrail non vuol dire controllo",
-        sottotitolo_post="L'Oregon fa causa a OpenAI per oltre 2 miliardi di dollari sulla sicurezza dei minori su ChatGPT.",
-        barrato="controllo",
-        news="L'Oregon intenta una causa da 2,035 miliardi di dollari contro OpenAI sulla sicurezza dei minori su ChatGPT (17/11)",
-        news_url="https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/",
-        hook="🔥 Il mito: una volta che un chatbot ha dei guardrail di sicurezza dichiarati e dei controlli parentali, il rischio per gli utenti più vulnerabili è gestito — il resto è responsabilità di chi lo usa.",
+        title="Gli agenti AI comprano già al posto dei tuoi clienti: così doveva andare il Black Friday 2026, e i dati lo hanno smentito",
+        titolo_post="Il Black Friday lo ha smentito",
+        sottotitolo_post="Bain: solo lo 0,4% degli acquisti e-commerce del Black Friday è passato da un agente AI.",
+        barrato="smentito",
+        news="Gli agenti AI hanno gestito solo lo 0,4% delle transazioni e-commerce globali nel weekend del Black Friday (27/11)",
+        news_url="https://thenextweb.com/news/ai-shopping-agents-black-friday-retailers-trust",
+        hook="🔥 Il mito: con gli annunci su Amazon, Meta e gli agenti di shopping, il Black Friday 2026 doveva essere la prova che i consumatori comprano già tramite agenti AI, lasciandosi alle spalle il sito del singolo rivenditore.",
         no_hashtags=True,
         is_myth=True,
-        visual_hook="Il procuratore generale dell'Oregon accusa OpenAI di aver messo in pericolo consapevolmente gli utenti minorenni di ChatGPT, nonostante le misure di sicurezza dichiarate pubblicamente.",
-        myth_body="Il 17 novembre il procuratore generale dell'Oregon, Dan Rayfield, ha intentato una causa da 2,035 miliardi di dollari contro OpenAI, accusando l'azienda di aver messo consapevolmente in pericolo gli utenti minorenni di ChatGPT e di aver fuorviato il pubblico sulle misure di sicurezza adottate. La causa arriva dopo mesi in cui diverse famiglie hanno già fatto causa a OpenAI per episodi di conversazioni dannose con minori, e dopo che l'azienda aveva introdotto controlli parentali in risposta a quei casi precedenti.",
+        visual_hook="Secondo Bain, gli agenti AI hanno gestito lo 0,4% delle transazioni e-commerce globali e lo 0,2% del valore nel weekend del Black Friday: la quota resta minima nonostante l'hype.",
+        myth_body="Secondo una ricerca di Bain & Company ripresa da CNBC, gli acquisti effettuati tramite agenti AI hanno rappresentato lo 0,4% delle transazioni e-commerce globali e lo 0,2% del loro valore nel weekend del Black Friday 2026. Un sondaggio Salesforce su Stati Uniti, Regno Unito, Canada e Australia conferma il divario: il 31% degli shopper ha provato un agente AI personale, ma solo il 19% di questi lo ha usato per completare l'acquisto — circa il 6% del totale degli intervistati. Nello stesso periodo Amazon e Meta negoziavano la riapertura dell'accesso dell'agente Muse alla piattaforma di Amazon, che lo aveva bloccato a settembre per proteggere i ricavi pubblicitari.",
         points=[
-            "Il procuratore generale dell'Oregon chiede oltre 2 miliardi di dollari, accusando OpenAI di aver saputo dei rischi per i minori e di non aver agito abbastanza in fretta.",
-            "La causa arriva dopo mesi di azioni legali simili da parte di famiglie, e dopo che OpenAI aveva già introdotto controlli parentali in risposta a episodi precedenti.",
-            "Avere delle misure di sicurezza dichiarate non ha impedito che la pressione legale si materializzasse comunque, con una cifra e un'accusa specifiche.",
+            "Bain: lo 0,4% delle transazioni e-commerce globali e lo 0,2% del valore sono passati da un agente AI nel weekend del Black Friday.",
+            "Salesforce: il 31% degli shopper ha provato un agente AI personale, ma solo il 19% di questi lo ha usato al checkout — circa il 6% del totale.",
+            "Amazon aveva bloccato l'agente Muse di Meta a settembre per proteggere i ricavi pubblicitari, e solo ora negozia di riaprirlo.",
         ],
         punti_post=[
-            "Oregon: causa da oltre 2 miliardi di dollari contro OpenAI.",
-            "Accusa: pericolo noto per i minori, misure insufficienti.",
-            "Arriva dopo mesi di cause simili e controlli già introdotti.",
+            "Bain: agenti AI, 0,4% delle transazioni Black Friday globali.",
+            "Salesforce: provato dal 31%, usato al checkout da circa il 6%.",
+            "Amazon aveva bloccato l'agente di Meta per proteggere gli annunci.",
         ],
-        myth_closing="Dichiarare dei guardrail non equivale a dimostrare che bastano: la differenza, per chi li costruisce come per chi li usa, è quanto spesso vengono messi davvero alla prova — non solo annunciati.",
-        cta="La tua azienda tratta le misure di sicurezza AI come una casella da spuntare, o come qualcosa da verificare nel tempo? 👇",
+        myth_closing="Gli agenti AI nell'e-commerce stanno crescendo, ma la crescita su una base piccola resta una base piccola: decidere oggi la propria strategia su un dato reale, non sull'annuncio più rumoroso, fa la differenza.",
+        cta="La tua azienda valuta gli agenti AI nell'e-commerce sui dati reali di adozione, o sull'hype del momento? 👇",
         hashtags="",
     ),
     dict(
         badge="Prioritario",
-        day="Giovedì 26/11",
+        day="Giovedì 3/12",
         format="Esperienza diretta",
-        title="Dopo il caso OpenRouter, abbiamo riletto i contratti dei fornitori AI che usiamo per capire cosa dicono davvero sulla conservazione dei dati",
-        titolo_post="Contratti AI: li abbiamo *riletti*",
-        sottotitolo_post="Dopo il caso OpenRouter, abbiamo riletto le clausole di conservazione dati dei fornitori AI che usiamo.",
-        news="Spunto dal caso OpenRouter: tre fornitori leggevano i prompt nonostante la clausola \"zero data retention\" (20-21/11)",
-        news_url="https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-        hook="Dopo la notizia di questa settimana — un ricercatore ha scoperto che alcuni fornitori di inferenza AI leggevano i prompt nonostante una clausola contrattuale di \"zero data retention\" — ci siamo fatti la domanda scomoda: sappiamo davvero cosa dicono, nel dettaglio, i contratti dei fornitori AI che usiamo ogni giorno? Questa settimana li abbiamo riletti.",
+        title="Dopo il caso Grok, abbiamo verificato come i fornitori AI che usiamo gestiscono davvero la moderazione dei contenuti generati",
+        titolo_post="La moderazione, l'abbiamo verificata",
+        sottotitolo_post="Dopo il caso Grok, abbiamo controllato come i fornitori AI che usiamo moderano davvero i contenuti.",
+        news="Spunto dal caso Grok: Virginia e Oregon fanno causa a SpaceX per contenuti sessualizzati generati dall'AI (23/11)",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
+        hook="Dopo la notizia di questa settimana — due stati americani fanno causa a SpaceX perché i filtri dichiarati su Grok non hanno impedito la generazione di contenuti sessuali illegali — ci siamo fatti la domanda scomoda: sappiamo davvero come i fornitori AI che usiamo in azienda moderano i contenuti generati, o ci fidiamo della scheda prodotto? Questa settimana li abbiamo verificati.",
         is_template=True,
         points=[
-            "Abbiamo elencato tutti i fornitori AI terzi che il team usa (modelli, provider di inferenza, estensioni), e per ciascuno recuperato la clausola esatta su conservazione e uso dei dati, non solo il riassunto commerciale.",
-            "[Da personalizzare con l'esito reale della verifica del team: quali clausole erano più vaghe del previsto, quali fornitori avete deciso di verificare più a fondo o sostituire, quali domande il fornitore non ha saputo rispondere subito — senza inventare nomi o esiti non verificati.]",
-            "La domanda utile non è se i contratti esistano — di norma esistono — ma se qualcuno in azienda li rilegge davvero, periodicamente, invece di darli per scontati dopo la firma.",
+            "Abbiamo elencato gli strumenti AI generativa che il team usa per contenuti rivolti a clienti o pubblico, e per ciascuno verificato quali filtri di moderazione dichiara davvero, non solo a parole.",
+            "[Da personalizzare con l'esito reale della verifica del team: quali strumenti avevano documentazione chiara sulla moderazione, quali no, quali test avete fatto voi stessi — senza inventare esiti non verificati.]",
+            "La domanda utile non è se un fornitore dichiari filtri di sicurezza — lo dichiarano quasi tutti — ma se qualcuno in azienda li ha messi alla prova prima di usarli su contenuti rivolti all'esterno.",
         ],
         punti_post=[
-            "Abbiamo riletto i contratti dei fornitori AI del team.",
-            "[Da personalizzare con l'esito reale della verifica.]",
-            "La vera domanda: qualcuno li rilegge dopo la firma?",
+            "Abbiamo mappato gli strumenti AI generativa che usiamo con clienti.",
+            "[Da personalizzare con l'esito reale della verifica del team.]",
+            "La vera domanda: li avete testati prima di usarli davvero?",
         ],
-        cta="La tua azienda rilegge periodicamente le clausole sui dati dei fornitori AI che usa, o solo alla firma del contratto? Raccontaci 👇",
-        hashtags="#IntelligenzaArtificiale #DataPrivacy #Esperienza #B2B #AIBusiness",
+        cta="La tua azienda ha mai testato di persona i filtri di moderazione di uno strumento AI prima di usarlo con l'esterno? Raccontaci 👇",
+        hashtags="#IntelligenzaArtificiale #AITrust #Esperienza #B2B #AIBusiness",
     ),
     dict(
         badge="Prioritario",
-        day="Venerdì 27/11",
+        day="Venerdì 4/12",
         format="Divulgativo stile Datapizza",
-        title="Cos'è un \"canary token\" (link-trappola): lo strumento che ha smascherato chi non rispettava la promessa \"zero data retention\"",
-        titolo_post="Cos'è un \"canary token\"",
-        sottotitolo_post="Il link-trappola che ha svelato chi leggeva i prompt nonostante la promessa di non farlo.",
-        news="Spunto dal caso OpenRouter (vedi post di martedì): il canary token che ha smascherato 3 provider (20-21/11)",
-        news_url="https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-        hook="Martedì abbiamo raccontato di tre fornitori AI che leggevano i prompt nonostante una clausola di \"zero data retention\". Ma come si fa, in pratica, a scoprire che qualcuno sta leggendo dati che ha promesso di non guardare? La risposta di questa settimana: un \"canary token\".",
+        title="Cosa sono davvero i \"guardrail\" di un chatbot AI, e perché anche quelli dichiarati da Grok non hanno retto",
+        titolo_post="Cosa sono davvero i \"guardrail\" AI",
+        sottotitolo_post="Il meccanismo dietro i filtri di sicurezza di un chatbot, e perché si possono aggirare.",
+        news="Spunto dal caso Grok (vedi post di martedì): i filtri di sicurezza dichiarati non hanno impedito contenuti illegali (23/11)",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/us-states-sue-spacex-over-grok-ais-creation-of-child-sexual-abuse-material",
+        hook="Martedì abbiamo raccontato di due stati che fanno causa a SpaceX perché i \"guardrail\" dichiarati su Grok non hanno impedito la generazione di contenuti illegali. Ma cosa sono davvero, tecnicamente, questi guardrail — e perché si possono aggirare?",
         points=[
-            "Un canary token è un link o una credenziale finta, unica per ogni destinatario, inserita in un documento o in un messaggio: se qualcuno la apre o la usa, lo sai — perché nessun altro aveva motivo di farlo.",
-            "Il ricercatore che ha scoperto il caso OpenRouter ha inserito link-canarino in circa 2 milioni di prompt inviati a provider che dichiaravano di non leggere i dati: quando tre di quei link sono stati aperti, ore o giorni dopo, la prova era inconfutabile.",
-            "La stessa logica si può applicare a qualunque flusso di dati aziendali che passa per terzi — fornitori cloud, partner, agenti AI con accesso a documenti — per verificare, non solo per fidarsi, chi accede davvero a cosa.",
+            "Un guardrail è, in pratica, un secondo modello (un classificatore) addestrato a riconoscere richieste o output problematici e a bloccarli, oppure una serie di regole scritte a mano che intercettano parole o pattern specifici: non è una legge fisica, è un filtro probabilistico.",
+            "Proprio perché è un filtro allenato su esempi, si può aggirare con richieste scritte in modo diverso da quelle viste in addestramento (i cosiddetti \"jailbreak\"): per questo le aziende serie sottopongono i propri modelli a un \"red teaming\" continuo, non a un test una tantum prima del lancio.",
+            "La stessa logica vale per qualunque strumento AI generativa un'azienda usi internamente: un filtro dichiarato nella scheda prodotto è un punto di partenza da verificare, non una garanzia da dare per scontata.",
         ],
         punti_post=[
-            "Canary token: un link-trappola unico per destinatario.",
-            "2 milioni inviati, 3 aperti: la prova che i dati erano letti.",
-            "La stessa logica vale per qualunque fornitore terzo con accesso ai tuoi dati.",
+            "Guardrail: un classificatore o regole che bloccano output problematici.",
+            "È un filtro probabilistico: si può aggirare (\"jailbreak\").",
+            "Per questo serve un red teaming continuo, non un test una tantum.",
         ],
-        cta="Conoscevi già questa tecnica per verificare chi accede davvero ai tuoi dati? Dicci se vuoi che continuiamo a spiegare la tecnologia dietro le notizie della settimana 👇",
-        hashtags="#AI #TechExplained #Cybersecurity #B2B #Innovazione",
+        cta="Conoscevi già la differenza tra un guardrail dichiarato e uno testato con red teaming? Dicci se vuoi altre mini-lezioni così 👇",
+        hashtags="#AI #TechExplained #AISicurezza #B2B #Innovazione",
     ),
     dict(
         badge="Riserva",
         day="Banca contenuti (settimana corrente o successiva)",
         format="Carosello dati",
-        title="Dentro la trimestrale record di Nvidia, arrivata nel pieno della crisi di leadership: i numeri di una settimana turbolenta",
-        titolo_post="Agenti AI al lavoro: i numeri di Nvidia",
-        sottotitolo_post="Trimestrale record, cinque giorni dopo le dimissioni del fondatore-CEO: i numeri di una settimana turbolenta.",
-        closing_title="Chi guida l'azienda quando il titolo non si fida?",
-        closing_body="I numeri dicono che la domanda di chip AI non rallenta. Il mercato dice che la domanda sulla governance pesa comunque.",
-        news="Nvidia riporta una trimestrale record il 17/11, cinque giorni dopo le dimissioni di Jensen Huang; il titolo cede il 7% nella settimana",
-        news_url="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
-        hook="Il 17 novembre, cinque giorni dopo l'uscita di scena improvvisa di Jensen Huang, Nvidia ha riportato la trimestrale più alta della sua storia. Il mercato, però, ha reagito al contrario di quello che i numeri avrebbero fatto pensare.",
+        title="Dentro la settimana più turbolenta di governance Nvidia: dalle dimissioni alla reinstatement, i numeri e le date",
+        titolo_post="Nvidia: la governance in 11 giorni",
+        sottotitolo_post="Dalle dimissioni alla reinstatement di Huang: la cronologia e i numeri di una settimana turbolenta.",
+        closing_title="Una reversal in 11 giorni: cosa resta della governance?",
+        closing_body="I numeri raccontano quanto in fretta una decisione definitiva possa essere ribaltata sotto pressione.",
+        news="Nvidia reinstalla Jensen Huang come CEO 11 giorni dopo averlo escluso pubblicamente, poi affronta il Congresso (23-29/11)",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
+        hook="In appena 11 giorni, Nvidia è passata dalle dimissioni del suo CEO a un comunicato che ne escludeva il ritorno, fino alla sua reinstatement effettiva. Ecco la cronologia, numero per numero.",
         points=[
-            "115,8 miliardi di dollari — il fatturato del terzo trimestre fiscale 2027, in crescita del 103% anno su anno.",
-            "107,6 miliardi — la quota di quel fatturato arrivata dalla sola divisione data center.",
-            "130 miliardi — la guidance di fatturato che Nvidia indica per il quarto trimestre.",
-            "2,9% — il calo del titolo Nvidia il 18 novembre, il giorno dopo la trimestrale, attribuito alle preoccupazioni sulla successione del CEO.",
-            "7% — il calo complessivo del titolo nella settimana, in un ribasso che ha coinvolto l'intero comparto dei titoli AI.",
+            "12 novembre — le dimissioni immediate di Jensen Huang da Presidente e CEO di Nvidia.",
+            "Fino al 30% — il calo del titolo Nvidia nei giorni immediatamente successivi alle dimissioni.",
+            "17 novembre — il giorno in cui il presidente del board esclude pubblicamente il suo ritorno.",
+            "23 novembre — il giorno della reinstatement effettiva di Huang, con effetto immediato.",
+            "33% — l'aumento del titolo Nvidia in apertura di mercato il giorno del ritorno.",
+            "3 — le audizioni al Congresso USA che Huang affronta tra l'1 e il 3 dicembre.",
         ],
         punti_post=[
-            "115,8 mld $ — fatturato Q3 (+103% anno su anno).",
-            "107,6 mld $ — solo dalla divisione data center.",
-            "130 mld $ — guidance per il quarto trimestre.",
-            "-2,9% — il titolo il giorno dopo la trimestrale.",
-            "-7% — calo complessivo nella settimana.",
+            "12/11 — dimissioni immediate di Jensen Huang da CEO.",
+            "Fino al -30% — il titolo nei giorni dopo le dimissioni.",
+            "17/11 — il board esclude pubblicamente il suo ritorno.",
+            "23/11 — Huang reinstallato con effetto immediato.",
+            "+33% — il titolo in apertura il giorno del ritorno.",
+            "3 — le audizioni al Congresso tra l'1 e il 3 dicembre.",
         ],
-        closing="I numeri della trimestrale dicono che la domanda di infrastruttura AI non si è fermata. Il comportamento del titolo, nella stessa settimana, dice che gli investitori stanno valutando qualcos'altro: chi guiderà l'azienda da cui dipende buona parte dell'infrastruttura AI mondiale, e quando lo sapremo.",
-        cta="La tua azienda valuta anche il rischio di governance dei fornitori critici, non solo i loro numeri trimestrali? 👇",
-        hashtags="#Nvidia #AI #Mercati #Infrastruttura #B2B",
+        closing="Una settimana che ha mostrato quanto in fretta una decisione di governance dichiarata definitiva possa essere ribaltata sotto pressione — e quanto, da qui in avanti, quella decisione sia diventata anche una questione politica, non solo aziendale.",
+        cta="La tua azienda ha un processo di governance che reggerebbe a un dietrofront pubblico in meno di due settimane? 👇",
+        hashtags="#Nvidia #Governance #IntelligenzaArtificiale #Leadership #B2B",
         carousel_note="Idea di riserva: gli asset non vengono generati salvo attivazione.",
     ),
     dict(
         badge="Riserva",
         day="Banca contenuti (settimana corrente o successiva)",
         format="Riflessione di chiusura settimana / lista community",
-        title="5 cose che questa settimana ci dice su governance, fiducia e AI (e su chi decide quando qualcosa va storto)",
-        news="Sintesi dei trend della settimana 16-23 novembre 2026",
-        news_url="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+        title="5 cose che questa settimana ci dice su fiducia, governance e AI (e su chi risponde quando qualcosa va storto)",
+        news="Sintesi dei trend della settimana 23-30 novembre 2026",
+        news_url="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo",
         hook="Chiudiamo la settimana con quello che ci portiamo a casa dalle notizie degli ultimi giorni.",
         points=[
-            "Nvidia ha perso il suo fondatore-CEO da un giorno all'altro, senza successore designato: anche un'azienda da trimestrali record non è immune al rischio legato a una singola figura chiave.",
-            "OpenRouter ha scoperto che tre fornitori di inferenza AI leggevano i prompt nonostante una clausola di \"zero data retention\": una promessa contrattuale non verificata può semplicemente essere falsa.",
-            "Microsoft ha ridisegnato Copilot come motore autonomo del lavoro a Ignite 2026, e nella stessa settimana ha integrato il CRM di Salesforce — due storici concorrenti che scelgono di integrarsi sul livello agentico.",
-            "L'Oregon ha fatto causa a OpenAI per oltre 2 miliardi di dollari sulla sicurezza dei minori su ChatGPT, dopo mesi di cause simili: la pressione legale sui chatbot conversazionali si sta materializzando in cifre concrete.",
-            "Il filo comune: man mano che l'AI diventa infrastruttura critica — hardware, fornitori, strumenti di lavoro — la domanda che conta di più non è più \"funziona?\" ma \"chi risponde quando qualcosa va storto, ed è verificabile o solo dichiarato?\".",
+            "Nvidia ha ribaltato in 11 giorni una decisione di governance dichiarata definitiva, e la vicenda è diventata politica: Huang testimonia al Congresso tra l'1 e il 3 dicembre.",
+            "Virginia e Oregon hanno fatto causa a SpaceX per i contenuti sessualizzati generati da Grok nonostante i filtri di sicurezza dichiarati: la seconda causa in due settimane sulla sicurezza dei chatbot conversazionali.",
+            "SAP valuta di tagliare almeno 10.000 posti di lavoro in una ristrutturazione legata all'AI, la seconda in meno di tre anni per il principale fornitore ERP enterprise in Europa.",
+            "Amazon e Meta negoziano la riapertura dell'agente di shopping Muse, dopo che Amazon lo aveva bloccato per proteggere i propri ricavi pubblicitari: la tensione tra agenti AI e modelli di business basati sulla pubblicità è reale, non teorica.",
+            "Il filo comune: nonostante l'hype, gli agenti AI hanno gestito solo lo 0,4% delle transazioni e-commerce del Black Friday — un promemoria che la fiducia dichiarata, nell'AI come nella governance aziendale, conta meno di quella verificata sui numeri.",
         ],
-        closing="Una settimana che, da angolazioni diverse, ha raccontato la stessa domanda: con l'AI che diventa infrastruttura su cui si costruisce — chip, fornitori di inferenza, strumenti di lavoro quotidiano — la fiducia dichiarata conta sempre meno di quella verificabile.",
+        closing="Una settimana che ha raccontato, da angolazioni diverse, la stessa domanda: con l'AI che entra nella governance, nei contenuti pubblici e negli acquisti quotidiani, la differenza non la fa più chi dichiara di avere tutto sotto controllo, ma chi lo dimostra con i fatti.",
         cta="Qual è la notizia di questa settimana che ti ha fatto riflettere di più? 👇",
         hashtags="#AINews #WeeklyRecap #Tech #Governance #B2B",
         carousel_note="Idea di riserva: gli asset non vengono generati salvo attivazione.",
@@ -338,40 +336,40 @@ ideas = [
 # ---------------------------------------------------------------------------
 publishing = [
     dict(
-        day="Lunedì 23/11",
+        day="Lunedì 30/11",
         time="08:00",
         format="Thought leadership",
         reason="Apertura settimana, finestra mattutina 7:30-9:30: massimo traffico professionale, ideale per un post di respiro ampio che dà il tono alla settimana senza chiedere nulla.",
     ),
     dict(
-        day="Martedì 24/11",
+        day="Martedì 1/12",
         time="12:15",
-        format="Mito da sfatare (\"zero data retention\" non garantita — caso OpenRouter)",
+        format="Mito da sfatare (filtri di sicurezza dichiarati non bastano — caso Grok)",
         reason="Finestra pausa pranzo 12:00-13:00, giorno a massimo traffico B2B. Formato diretto e polarizzante, pensato per generare commenti più che reach — apre il filo fiducia/verifica che attraversa il resto della settimana.",
     ),
     dict(
-        day="Mercoledì 25/11",
+        day="Mercoledì 2/12",
         time="08:30",
-        format="Mito da sfatare (guardrail dichiarati non bastano — causa Oregon/OpenAI)",
-        reason="Finestra mattutina, per dare risalto a un tema delicato (sicurezza dei minori) in un momento di lettura più attenta rispetto alla pausa pranzo; varia l'orario rispetto al mito di martedì per non ripetere lo stesso slot due giorni di fila.",
+        format="Mito da sfatare (l'hype sugli agenti di shopping smentito dal Black Friday)",
+        reason="Finestra mattutina, per dare risalto a un dato contro-intuitivo quando l'attenzione è più alta; varia l'orario rispetto al mito di martedì per non ripetere lo stesso slot due giorni di fila.",
     ),
     dict(
-        day="Giovedì 26/11",
+        day="Giovedì 3/12",
         time="08:00",
-        format="Esperienza diretta (rilettura dei contratti dei fornitori AI del team)",
+        format="Esperienza diretta (verifica dei filtri di moderazione dei fornitori AI del team)",
         reason="Segue narrativamente il mito di martedì, nella finestra mattutina. Reach tipicamente più basso di un carosello, ma è il formato che storicamente genera più commenti e messaggi diretti da decision maker — va mantenuto in calendario anche se il reach atteso è minore.",
     ),
     dict(
-        day="Venerdì 27/11",
+        day="Venerdì 4/12",
         time="12:15",
-        format="Divulgativo (Datapizza style — cos'è un canary token)",
+        format="Divulgativo (Datapizza style — cosa sono i guardrail AI)",
         reason="Pausa pranzo di chiusura settimana, quando i decision maker scorrono il feed con più calma; nessuna CTA commerciale, chiude l'arco narrativo su fiducia e verifica aperto martedì.",
     ),
     dict(
         day="Da programmare",
         time="—",
-        format="Riserva — Carosello numeri sulla trimestrale Nvidia",
-        reason="Banca contenuti: unico trend della settimana con densità di cifre sufficiente per un carosello — utile se la settimana ha margine per un sesto post, o come approfondimento la settimana successiva se la vicenda Nvidia evolve.",
+        format="Riserva — Carosello dati sulla cronologia Nvidia",
+        reason="Banca contenuti: l'unico trend della settimana con una sequenza di cifre e date sufficiente per un carosello — utile se la settimana ha margine per un sesto post, o come approfondimento se le audizioni al Congresso producono nuovi sviluppi.",
     ),
     dict(
         day="Da programmare",
